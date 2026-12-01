@@ -27,8 +27,6 @@ const ITEMS = [
   {name:"Dadih Lemon", level:66, category:"Badas Saus", img:"images/22.5.jpeg", price:40},
   {name:"Saus Tomat", level:69, category:"Badas Saus", img:"images/22.7.jpeg", price:40},
   {name:"Salsa", level:77, category:"Badas Saus", img:"images/22.8.jpeg", price:40},
-  {name:"Hummus", level:95, category:"Badas Saus", img:"images/22.9.jpeg", price:40},
-  {name:"Saus Markisa", level:100, category:"Badas Saus", img:"images/22.10.jpeg", price:40},
 
   {name:"Roti Gandum", level:2, category:"Badas Lainnya", img:"images/1.1.jpeg", price:10},
   {name:"Kain Katun", level:18, category:"Badas Lainnya", img:"images/7.2.jpeg", price:20},
